@@ -1,0 +1,3 @@
+*.dll
+*.exe
+!parksmart2.exe
